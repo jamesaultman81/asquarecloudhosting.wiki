@@ -16,10 +16,15 @@ Here are some methods that have proven to work best for an error like the error 
 
 Here are the steps you need to follow for this method:
 **Step 1:** Open your default internet browser.
+
 **Step 2:** Type in ‘QuickBooks.com’ in the search bar.
+
 **Step 3:** Make sure to notice how much time it takes for your browser to launch the website.
+
 **Step 4:** If the website takes too much time to load, there must be some issue with your internet connection. 
+
 **Step 5:** Get in touch with your internet service provider and get this issue fixed. That will surely take the QuickBooks Error 590 away for you.
+
 **Step 6:** However, if your internet is working fine. There must be another reason why you are seeing the error code 590. Try the next solution in that case.
 
 Also Related Post: [QuickBooks Cannot Communicate With The Company File](https://asquarecloudhosting.com/quickbooks-cannot-communicate-with-the-company-file/)

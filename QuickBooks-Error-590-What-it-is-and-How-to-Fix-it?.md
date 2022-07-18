@@ -33,30 +33,50 @@ Also Related Post: [QuickBooks Cannot Communicate With The Company File](https:/
 
 You might come across the Bank Connection QB error 590 because your bank/financial institution has updated its website. Follow the steps given below to resolve this:
 **Step 1:** Launch your QuickBooks.
+
 **Step 2:** Go over to the ‘Banking’ option from the left menu.
+
 **Step 3:** Now, click on the option that says ‘Update’.
+
 **Step 4:** QBO will now try to connect to your bank in order to manually update your account.
+
 **Step 5:** Next, you will have to click on the icon called ‘Edit’ that is present next to the bank name.
+
 **Step 6:** Select ‘Edit Sign-in info’.
+
 **Step 7:** Going further you now have to enter your user ID and password correctly.
+
 **Step 8:** Once through, proceed to click on ‘Save and connect’.
+
 **Step 9:** Lastly, check if you still get the QuickBooks error code 590. If you do, proceed with the next solution.
 
 **Solution 3: Try To Add A New Connection**
 
 If you come across the QB Connection to bank Error 590, it means that your bank’s login window was closed when it was attempting to add a new connection. It could also be due to the long time taken to verify the Google ReCaptcha. Follow the steps given below to access your transactions manually:
 **Step 1:** Go ahead and sign in to your bank’s website.
+
 **Step 2:** Now, select the date range of the transactions that you wish to see.
+
 **Step 3:** Choose one of the following supported file types:
+
 3.1: Comma-Separated Values (CSV)
+
 3.2: Quicken (QFX)
+
 3.3: QuickBooks Online (QBO)
+
 3.4: Microsoft Money (OFX)
+
 **Step 4:** Next, simply download this file to your system.
+
 **Step 5:** Make sure to store the file in an easily accessible location so that you have no trouble locating it.
+
 **Step 6:** Log in to your QuickBooks Online Account in order to upload this file.
+
 **Step 7:** On the left pane, you will see the ‘Banking’ tab. Click on it.
+
 **Step 8:** At the top right, locate and click on the button that says ‘File Upload’ from the drop-down menu.
+
 **Step 9:** Lastly, browse the file you saved and you are good to go!
 
 
